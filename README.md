@@ -46,6 +46,10 @@ Read Foundation School & College, Dhirkot
 
 Seeking opportunities where I can apply my technical knowledge, communication abilities, and problem-solving skills while gaining valuable professional experience. I am eager to learn new technologies and contribute effectively to organizational growth.
 
+## LIVE DEMO
+
+https://abdulghani50734.github.io/Abdul-Ghani-portfolio-/
+
 ## Connect With Me
 
 - Email: a720802345@gmail.com
